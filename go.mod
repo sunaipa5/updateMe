@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	fyne.io/systray v1.12.2
 	github.com/PuerkitoBio/goquery v1.14.0
-	github.com/sunaipa5/cloudscraper_go v0.5.4
+	github.com/sunaipa5/cloudscraper_go v0.5.5
 )
 
 require (
@@ -16,15 +16,16 @@ require (
 	github.com/andybalholm/cascadia v1.3.5 // indirect
 	github.com/gaukas/clienthellod v0.4.2 // indirect
 	github.com/gaukas/godicttls v0.0.4 // indirect
+	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/godbus/dbus/v5 v5.2.4 // indirect
 	github.com/google/gopacket v1.1.19 // indirect
-	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
+	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
 	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4 // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
-	github.com/onsi/ginkgo/v2 v2.38.0 // indirect
+	github.com/onsi/ginkgo/v2 v2.40.2 // indirect
 	github.com/quic-go/qpack v0.6.0 // indirect
-	github.com/quic-go/quic-go v0.66.0 // indirect
+	github.com/quic-go/quic-go v0.67.0 // indirect
 	github.com/refraction-networking/uquic v0.0.6 // indirect
 	github.com/refraction-networking/utls v1.8.2 // indirect
 	go.uber.org/mock v0.6.0 // indirect
